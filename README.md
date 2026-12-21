@@ -10,11 +10,11 @@ Los modelos de ecuaciones estructurales (SEM) permiten estudiar relaciones entre
 
 El curso tiene **3 sesiones de 2 horas**:
 
-| Sesión | Tema | Notebook |
-|:--|:--|:--|
-| 1 | Introducción a los SEM y análisis de senderos | [`S1_path_analysis.ipynb`](notebooks/S1_path_analysis.ipynb) |
-| 2 | Modelo de medida: análisis factorial confirmatorio (AFC) | Próximamente |
-| 3 | Modelo estructural completo y reporte de resultados | Próximamente |
+| Sesión | Tema | Presentación | Notebook |
+|:--|:--|:--|:--|
+| 1 | Introducción a los SEM y análisis de senderos | [Ver presentación](https://etarazonav.github.io/sem-ulima/presentaciones/sesion1.html) | [`S1_path_analysis.ipynb`](notebooks/S1_path_analysis.ipynb) |
+| 2 | Modelo de medida: análisis factorial confirmatorio (AFC) | Próximamente | Próximamente |
+| 3 | Modelo estructural completo y reporte de resultados | Próximamente | Próximamente |
 
 ## Cómo usar los notebooks
 
@@ -51,6 +51,7 @@ Los datos son simulados con fines didácticos: no corresponden a ninguna empresa
 ```
 sem-ulima/
 ├── README.md
+├── presentaciones/  presentaciones de cada sesión (HTML)
 ├── notebooks/   notebooks de R para Google Colab, uno por sesión
 └── datos/       base de datos del caso
 ```
