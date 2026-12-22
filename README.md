@@ -13,7 +13,7 @@ El curso tiene **3 sesiones de 2 horas**:
 | Sesión | Tema | Presentación | Notebook |
 |:--|:--|:--|:--|
 | 1 | Introducción a los SEM y análisis de senderos | [Ver presentación](https://etarazonav.github.io/sem-ulima/presentaciones/sesion1.html) | [`S1_path_analysis.ipynb`](notebooks/S1_path_analysis.ipynb) |
-| 2 | Modelo de medida: análisis factorial confirmatorio (AFC) | Próximamente | Próximamente |
+| 2 | El componente de medida del SEM: análisis factorial confirmatorio (AFC) | [Ver presentación](https://etarazonav.github.io/sem-ulima/presentaciones/sesion2.html) | [`S2_AFC.ipynb`](notebooks/S2_AFC.ipynb) |
 | 3 | Modelo estructural completo y reporte de resultados | Próximamente | Próximamente |
 
 ## Cómo usar los notebooks
@@ -23,6 +23,8 @@ No necesitas instalar nada: los notebooks se ejecutan en Google Colab con R.
 1. Abre el notebook de la sesión:
 
    **Sesión 1:** [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/etarazonav/sem-ulima/blob/main/notebooks/S1_path_analysis.ipynb)
+
+   **Sesión 2:** [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/etarazonav/sem-ulima/blob/main/notebooks/S2_AFC.ipynb)
 
 2. Ve a **Archivo → Guardar una copia en Drive**, para que tus cambios queden en tu cuenta.
 3. Revisa que el entorno sea R: **Entorno de ejecución → Cambiar tipo de entorno de ejecución → R**.
@@ -42,7 +44,7 @@ Los datos se cargan solos desde este repositorio, así que no hace falta descarg
 | Resultado del enfoque | `P10.1` a `P10.6` |
 | Ítems únicos | `Imagen`, `Satisfaccion`, `Confianza`, `Recomendacion` |
 
-La sesión 1 usa los ítems únicos. Los bloques de ítems se usan en las sesiones 2 y 3.
+La sesión 1 usa los ítems únicos. La sesión 2 usa los cuatro bloques de ítems (24 ítems) para el análisis factorial confirmatorio, y la sesión 3 los usa en el modelo estructural completo. El ejemplo de segundo orden de la sesión 2 (Brown, 2015) viene incluido en el notebook como matriz de correlaciones, así que no necesita otra base de datos.
 
 Los datos son simulados con fines didácticos: no corresponden a ninguna empresa ni a personas reales.
 
