@@ -14,7 +14,11 @@ El curso tiene **3 sesiones de 2 horas**:
 |:--|:--|:--|:--|
 | 1 | Introducción a los SEM y análisis de senderos | [Ver presentación](https://etarazonav.github.io/sem-ulima/presentaciones/sesion1.html) | [`S1_path_analysis.ipynb`](notebooks/S1_path_analysis.ipynb) |
 | 2 | El componente de medida del SEM: análisis factorial confirmatorio (AFC) | [Ver presentación](https://etarazonav.github.io/sem-ulima/presentaciones/sesion2.html) | [`S2_AFC.ipynb`](notebooks/S2_AFC.ipynb) |
-| 3 | Modelo estructural completo y reporte de resultados | Próximamente | Próximamente |
+| 3 | Modelo estructural completo y reporte de resultados | [Ver presentación](https://etarazonav.github.io/sem-ulima/presentaciones/sesion3.html) | [`S3_SEM.ipynb`](notebooks/S3_SEM.ipynb) |
+
+### Material de consulta para todas las sesiones
+
+**[Guía de índices de ajuste en SEM (PDF)](https://etarazonav.github.io/sem-ulima/recursos/guia_indices_ajuste.pdf)**: qué índices son mejores cuanto más altos y cuáles cuanto más bajos, cómo se calcula cada uno, qué umbrales se recomiendan (con su fuente) y cómo tomar la decisión.
 
 ## Cómo usar los notebooks
 
@@ -25,6 +29,8 @@ No necesitas instalar nada: los notebooks se ejecutan en Google Colab con R.
    **Sesión 1:** [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/etarazonav/sem-ulima/blob/main/notebooks/S1_path_analysis.ipynb)
 
    **Sesión 2:** [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/etarazonav/sem-ulima/blob/main/notebooks/S2_AFC.ipynb)
+
+   **Sesión 3:** [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/etarazonav/sem-ulima/blob/main/notebooks/S3_SEM.ipynb)
 
 2. Ve a **Archivo → Guardar una copia en Drive**, para que tus cambios queden en tu cuenta.
 3. Revisa que el entorno sea R: **Entorno de ejecución → Cambiar tipo de entorno de ejecución → R**.
@@ -55,5 +61,6 @@ sem-ulima/
 ├── README.md
 ├── presentaciones/  presentaciones de cada sesión (HTML)
 ├── notebooks/   notebooks de R para Google Colab, uno por sesión
+├── recursos/    material de consulta para todas las sesiones (guía de índices de ajuste)
 └── datos/       base de datos del caso
 ```
